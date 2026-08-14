@@ -1,0 +1,319 @@
+/* /* =========================
+   ASSIGNMENTS
+========================= */
+
+.assignments-container {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                280px,
+                1fr
+            )
+        );
+
+    gap: 25px;
+
+}
+
+
+.assignment-card {
+
+    background: white;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+
+}
+
+
+.assignment-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+
+}
+
+
+.assignment-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+.assignment-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #eff6ff;
+
+    border-radius: 12px;
+
+    font-size: 25px;
+
+}
+
+
+.assignment-status {
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+}
+
+
+.assignment-status.pending {
+
+    background: #fef3c7;
+
+    color: #92400e;
+
+}
+
+
+.assignment-status.submitted {
+
+    background: #dcfce7;
+
+    color: #166534;
+
+}
+
+
+.assignment-card h3 {
+
+    margin-bottom: 10px;
+
+    font-size: 20px;
+
+}
+
+
+.assignment-card p {
+
+    color: #64748b;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+
+}
+
+
+.assignment-details {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.submit-assignment-btn {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2563eb;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+}
+
+
+.submit-assignment-btn:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+/* =========================
+   SUBMISSION MODAL
+========================= */
+
+.assignment-modal {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(
+            0,
+            0,
+            0,
+            0.5
+        );
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 1000;
+
+}
+
+
+.assignment-modal.active {
+
+    display: flex;
+
+}
+
+
+.modal-content {
+
+    width: 90%;
+
+    max-width: 500px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+}
+
+
+.modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+.close-modal {
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+}
+
+
+.modal-content label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+}
+
+
+.modal-content textarea {
+
+    width: 100%;
+
+    min-height: 120px;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    resize: vertical;
+
+    margin-bottom: 20px;
+
+}
+
+
+.modal-content input[type="file"] {
+
+    width: 100%;
+
+    margin-bottom: 20px;
+
+}
+
+
+#submitAssignmentForm button {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #16a34a;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+   

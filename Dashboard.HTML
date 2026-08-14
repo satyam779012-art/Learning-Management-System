@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+```
+<meta charset="UTF-8">
+
+<meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard - EduLearn LMS</title>
+
+<link rel="stylesheet"
+    href="Dashboard.CSS">
+
+<link rel="stylesheet"
+      href="Assignment.css">
+```
+
+</head>
+
+<body>
+
+```
+<!-- =========================
+     SIDEBAR
+========================== -->
+
+<aside class="sidebar">
+
+
+    <div class="dashboard-logo">
+
+        <span>Edu</span>Learn
+
+    </div>
+
+
+    <div class="sidebar-profile">
+
+        <div class="profile-avatar">
+
+            👨‍🎓
+
+        </div>
+
+
+        <h3 id="sidebarUserName">
+
+            Student Name
+
+        </h3>
+
+
+        <p>
+
+            Student
+
+        </p>
+
+    </div>
+
+
+    <nav class="sidebar-menu">
+
+
+        <a href="#overview"
+            class="menu-item active">
+
+            <span>📊</span>
+
+            Overview
+
+        </a>
+
+
+        <a href="#courses"
+            class="menu-item">
+
+            <span>📚</span>
+
+            My Courses
+
+        </a>
+
+
+        <a href="#assignments"
+            class="menu-item">
+
+            <span>📝</span>
+
+            Assignments
+
+        </a>
+
+
+        <a href="#progress"
+            class="menu-item">
+
+            <span>📈</span>
+
+            Progress
+
+        </a>
+
+
+        <a href="#grades"
+            class="menu-item">
+
+            <span>🎓</span>
+
+            Grades
+
+        </a>
+
+
+        <a href="#profile"
+            class="menu-item">
+
+            <span>👤</span>
+
+            Profile
+
+        </a>
+
+
+    </nav>
+
+
+    <button
+        class="logout-btn"
+        id="logoutBtn">
+
+        🚪 Logout
+
+    </button>
+
+
+</aside>
+
+
+<!-- =========================
+     MAIN CONTENT
+========================== -->
+
+<main class="main-content">
+
+
+    <!-- HEADER -->
+
+    <header class="dashboard-header">
+
+
+        <div>
+
+            <h1>
+
+                Dashboard
+
+            </h1>
+
+
+            <p>
+
+                Welcome back,
+
+                <span id="welcomeUserName">
+
+                    Student
+
+                </span>
+
+                👋
+
+            </p>
+
+        </div>
+
+
+        <div class="header-right">
+
+
+            <button class="notification-btn">
+
+                🔔
+
+                <span class="notification-dot">
+
+                </span>
+
+            </button>
+
+
+            <div class="header-avatar">
+
+                👨‍🎓
+
+            </div>
+
+
+        </div>
+
+
+    </header>
+
+
+    <!-- =========================
+         OVERVIEW
+    ========================== -->
+
+    <section id="overview"
+        class="dashboard-section">
+
+
+        <div class="section-title">
+
+            <h2>
+
+                Overview
+
+            </h2>
+
+
+            <p>
+
+                Your learning summary
+
+            </p>
+
+        </div>
+
+
+        <div class="stats-container">
+
+
+            <div class="stat-card">
+
+
+                <div class="stat-icon blue">
+
+                    📚
+
+                </div>
+
+
+                <div>
+
+                    <p>
+
+                        Enrolled Courses
+
+                    </p>
+
+
+                    <h2>
+
+                        6
+
+                    </h2>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="stat-card">
+
+
+                <div class="stat-icon green">
+
+                    ✅
+
+                </div>
+
+
+                <div>
+
+                    <p>
+
+                        Completed Courses
+
+                    </p>
+
+
+                    <h2>
+
+                        3
+
+                    </h2>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="stat-card">
+
+
+                <div class="stat-icon orange">
+
+                    📝
+
+                </div>
+
+
+                <div>
+
+                    <p>
+
+                        Pending Assignments
+
+                    </p>
+
+
+                    <h2>
+
+                        4
+
+                    </h2>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="stat-card">
+
+
+                <div class="stat-icon purple">
+
+                    📈
+
+                </div>
+
+
+                <div>
+
+                    <p>
+
+                        Overall Progress
+
+                    </p>
+
+
+                    <h2>
+
+                        68%
+
+                    </h2>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         MY COURSES
+    ========================== -->
+
+    <section id="courses"
+        class="dashboard-section">
+
+
+        <div class="section-title">
+
+
+            <h2>
+
+                My Courses
+
+            </h2>
+
+
+            <a href="#courses">
+
+                View All
+
+            </a>
+
+
+        </div>
+
+
+        <div class="course-dashboard-container">
+
+            <div id="dynamicCourses"></div>
+            
+
+            <!-- =========================
+                 WEB DEVELOPMENT
+            ========================== -->
+
+            <div
+                class="dashboard-course-card"
+                data-course="web-development">
+
+
+                <div class="course-top blue-bg">
+
+                    💻
+
+                </div>
+
+
+                <div class="dashboard-course-content">
+
+
+                    <span>
+
+                        Development
+
+                    </span>
+
+
+                    <h3>
+
+                        Web Development
+
+                    </h3>
+
+
+                    <p>
+
+                        HTML, CSS and JavaScript
+
+                    </p>
+
+
+                    <div class="progress-info">
+
+
+                        <span>
+
+                            Progress
+
+                        </span>
+
+
+                        <span id="webProgressText">
+
+                            0%
+
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="course-progress">
+
+
+                        <div
+                            id="webProgressBar"
+                            class="course-progress-bar">
+
+                        </div>
+
+
+                    </div>
+
+
+                    <button>
+
+                        Continue Learning
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- =========================
+                 DATA ANALYTICS
+            ========================== -->
+
+            <div
+                class="dashboard-course-card"
+                data-course="data-analytics">
+
+
+                <div class="course-top green-bg">
+
+                    📊
+
+                </div>
+
+
+                <div class="dashboard-course-content">
+
+
+                    <span>
+
+                        Data
+
+                    </span>
+
+
+                    <h3>
+
+                        Data Analytics
+
+                    </h3>
+
+
+                    <p>
+
+                        Excel, SQL, Python and Power BI
+
+                    </p>
+
+
+                    <div class="progress-info">
+
+
+                        <span>
+
+                            Progress
+
+                        </span>
+
+
+                        <span id="dataProgressText">
+
+                            0%
+
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="course-progress">
+
+
+                        <div
+                            id="dataProgressBar"
+                            class="course-progress-bar">
+
+                        </div>
+
+
+                    </div>
+
+
+                    <button>
+
+                        Continue Learning
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- =========================
+                 JAVA PROGRAMMING
+            ========================== -->
+
+            <div
+                class="dashboard-course-card"
+                data-course="java-programming">
+
+
+                <div class="course-top purple-bg">
+
+                    ☕
+
+                </div>
+
+
+                <div class="dashboard-course-content">
+
+
+                    <span>
+
+                        Programming
+
+                    </span>
+
+
+                    <h3>
+
+                        Java Programming
+
+                    </h3>
+
+
+                    <p>
+
+                        Core Java and OOP Concepts
+
+                    </p>
+
+
+                    <div class="progress-info">
+
+
+                        <span>
+
+                            Progress
+
+                        </span>
+
+
+                        <span id="javaProgressText">
+
+                            0%
+
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="course-progress">
+
+
+                        <div
+                            id="javaProgressBar"
+                            class="course-progress-bar">
+
+                        </div>
+
+
+                    </div>
+
+
+                    <button>
+
+                        Continue Learning
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         ASSIGNMENTS
+    ========================== -->
+
+    <section id="assignments"
+        class="dashboard-section">
+
+
+        <div class="section-title">
+
+
+            <div>
+
+                <h2>
+
+                    Assignments
+
+                </h2>
+
+
+                <p>
+
+                    Submit and track your assignments
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ASSIGNMENT CARDS -->
+
+        <div class="assignments-container">
+
+
+            <!-- ASSIGNMENT 1 -->
+
+            <div
+                class="assignment-card"
+                data-assignment="html-portfolio">
+
+
+                <div class="assignment-header">
+
+
+                    <div class="assignment-icon">
+
+                        🌐
+
+                    </div>
+
+
+                    <span
+                        class="assignment-status pending">
+
+                        Pending
+
+                    </span>
+
+
+                </div>
+
+
+                <h3>
+
+                    HTML Portfolio
+
+                </h3>
+
+
+                <p>
+
+                    Create a personal portfolio website using HTML and CSS.
+
+                </p>
+
+
+                <div class="assignment-details">
+
+
+                    <span>
+
+                        📚 Web Development
+
+                    </span>
+
+
+                    <span>
+
+                        📅 Due: 25 July 2026
+
+                    </span>
+
+
+                </div>
+
+
+                <button
+                    class="submit-assignment-btn">
+
+                    Submit Assignment
+
+                </button>
+
+
+            </div>
+
+
+            <!-- ASSIGNMENT 2 -->
+
+            <div
+                class="assignment-card"
+                data-assignment="sql-queries">
+
+
+                <div class="assignment-header">
+
+
+                    <div class="assignment-icon">
+
+                        🗄️
+
+                    </div>
+
+
+                    <span
+                        class="assignment-status submitted">
+
+                        Submitted
+
+                    </span>
+
+
+                </div>
+
+
+                <h3>
+
+                    SQL Queries
+
+                </h3>
+
+
+                <p>
+
+                    Write SQL queries to retrieve and analyze database records.
+
+                </p>
+
+
+                <div class="assignment-details">
+
+
+                    <span>
+
+                        📊 Data Analytics
+
+                    </span>
+
+
+                    <span>
+
+                        📅 Due: 28 July 2026
+
+                    </span>
+
+
+                </div>
+
+
+                <button
+                    class="submit-assignment-btn">
+
+                    View Submission
+
+                </button>
+
+
+            </div>
+
+
+            <!-- ASSIGNMENT 3 -->
+
+            <div
+                class="assignment-card"
+                data-assignment="java-oop">
+
+
+                <div class="assignment-header">
+
+
+                    <div class="assignment-icon">
+
+                        ☕
+
+                    </div>
+
+
+                    <span
+                        class="assignment-status pending">
+
+                        Pending
+
+                    </span>
+
+
+                </div>
+
+
+                <h3>
+
+                    Java OOP Project
+
+                </h3>
+
+
+                <p>
+
+                    Create a Java application using Object-Oriented Programming.
+
+                </p>
+
+
+                <div class="assignment-details">
+
+
+                    <span>
+
+                        💻 Java Programming
+
+                    </span>
+
+
+                    <span>
+
+                        📅 Due: 30 July 2026
+
+                    </span>
+
+
+                </div>
+
+
+                <button
+                    class="submit-assignment-btn">
+
+                    Submit Assignment
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         PROGRESS
+    ========================== -->
+
+    <section id="progress"
+        class="dashboard-section">
+
+
+        <div class="section-title">
+
+
+            <h2>
+
+                Learning Progress
+
+            </h2>
+
+
+        </div>
+
+
+        <div class="progress-card">
+
+
+            <div class="progress-circle">
+
+
+                <span>
+
+                    68%
+
+                </span>
+
+
+            </div>
+
+
+            <div class="progress-details">
+
+
+                <h3>
+
+                    Keep Going!
+
+                </h3>
+
+
+                <p>
+
+                    You are doing great.
+
+                    Continue learning to complete
+                    your courses.
+
+                </p>
+
+
+                <div class="overall-progress">
+
+
+                    <div class="overall-progress-bar">
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         GRADES
+    ========================== -->
+
+    <section id="grades"
+        class="dashboard-section">
+
+
+        <div class="section-title">
+
+
+            <h2>
+
+                Recent Grades
+
+            </h2>
+
+
+        </div>
+
+
+        <div class="grades-container">
+
+
+            <div class="grade-card">
+
+
+                <h3>
+
+                    Web Development
+
+                </h3>
+
+
+                <p>
+
+                    HTML & CSS Assignment
+
+                </p>
+
+
+                <strong>
+
+                    92 / 100
+
+                </strong>
+
+
+            </div>
+
+
+            <div class="grade-card">
+
+
+                <h3>
+
+                    Data Analytics
+
+                </h3>
+
+
+                <p>
+
+                    SQL Practice
+
+                </p>
+
+
+                <strong>
+
+                    88 / 100
+
+                </strong>
+
+
+            </div>
+
+
+            <div class="grade-card">
+
+
+                <h3>
+
+                    Java Programming
+
+                </h3>
+
+
+                <p>
+
+                    OOP Assignment
+
+                </p>
+
+
+                <strong>
+
+                    85 / 100
+
+                </strong>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         PROFILE
+    ========================== -->
+
+    <section id="profile"
+        class="dashboard-section">
+
+
+        <div class="section-title">
+
+
+            <h2>
+
+                My Profile
+
+            </h2>
+
+
+        </div>
+
+
+        <div class="profile-card">
+
+
+            <div class="large-avatar">
+
+                👨‍🎓
+
+            </div>
+
+
+            <div>
+
+
+                <h2 id="profileName">
+
+                    Student Name
+
+                </h2>
+
+
+                <p id="profileEmail">
+
+                    student@example.com
+
+                </p>
+
+
+                <p>
+
+                    Role: Student
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         ASSIGNMENT MODAL
+    ========================== -->
+
+    <div
+        class="assignment-modal"
+        id="assignmentModal">
+
+
+        <div class="modal-content">
+
+
+            <div class="modal-header">
+
+
+                <h2>
+
+                    Submit Assignment
+
+                </h2>
+
+
+                <button
+                    class="close-modal"
+                    id="closeModal">
+
+                    ×
+
+                </button>
+
+
+            </div>
+
+
+            <form
+                id="submitAssignmentForm">
+
+
+                <h3
+                    id="selectedAssignmentTitle">
+
+                    Assignment
+
+                </h3>
+
+
+                <br>
+
+
+                <label
+                    for="assignmentFile">
+
+                    Upload Assignment
+
+                </label>
+
+
+                <input
+                    type="file"
+                    id="assignmentFile"
+                    required>
+
+
+                <label
+                    for="assignmentComment">
+
+                    Comment
+
+                </label>
+
+
+                <textarea
+                    id="assignmentComment"
+                    placeholder="Write your comment...">
+
+                </textarea>
+
+
+                <button
+                    type="submit">
+
+                    Submit Assignment
+
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+
+    </div>
+
+    <div class="stat-card">
+
+    <div class="stat-icon red">
+
+        📝
+
+    </div>
+
+    <div>
+
+        <p>
+
+            Quiz Score
+
+        </p>
+
+        <h2 id="quizScore">
+
+            0%
+
+        </h2>
+
+    </div>
+
+</div>
+
+
+
+<section id="quick-actions" class="dashboard-section">
+
+    <div class="section-title">
+
+        <h2>Quick Actions</h2>
+
+        <p>Access frequently used features</p>
+
+    </div>
+
+    <div class="quick-actions-container">
+
+        <div class="quick-card">
+            <div class="quick-icon">📚</div>
+            <h3>Browse Courses</h3>
+            <button>Open</button>
+        </div>
+
+        <div class="quick-card">
+            <div class="quick-icon">📝</div>
+            <h3>Take Quiz</h3>
+            <button>Start</button>
+        </div>
+
+        <div class="quick-card">
+            <div class="quick-icon">📂</div>
+            <h3>Upload Assignment</h3>
+            <button>Upload</button>
+        </div>
+
+        <div class="quick-card">
+            <div class="quick-icon">🏆</div>
+            <h3>Certificates</h3>
+            <button>View</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="activity" class="dashboard-section">
+
+    <div class="section-title">
+
+        <h2>Recent Activity</h2>
+
+    </div>
+
+    <div class="activity-container">
+
+        <div class="activity-item">
+            <span class="activity-icon">✅</span>
+            <div>
+                <h4>Assignment Submitted</h4>
+                <p>HTML Portfolio submitted successfully.</p>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <span class="activity-icon">📚</span>
+            <div>
+                <h4>Course Completed</h4>
+                <p>Java Basics completed.</p>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <span class="activity-icon">🏆</span>
+            <div>
+                <h4>Certificate Earned</h4>
+                <p>Python Fundamentals Certificate generated.</p>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <span class="activity-icon">🔔</span>
+            <div>
+                <h4>New Notification</h4>
+                <p>New Data Analytics module is available.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<script src="Dashboard.js"></script>
+
+<script src="Assignment.js"></script>
+```
+
+</body>
+
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduVerse LMS | Register</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="register.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>EduVerse</h2>
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Register Section -->
+
+    <section class="register-section">
+
+        <!-- Left Side -->
+
+        <div class="left-side">
+
+            <h1>Create Your Account 🚀</h1>
+
+            <p>
+
+                Join EduVerse LMS and access premium courses,
+                assignments, quizzes and certificates.
+
+            </p>
+
+            <div class="info-card">
+
+                <div>
+                    <i class="fa-solid fa-book-open"></i>
+                    <h3>350+ Courses</h3>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-users"></i>
+                    <h3>25K Students</h3>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-award"></i>
+                    <h3>Certificates</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="right-side">
+
+            <div class="register-card">
+
+                <h2>Register</h2>
+
+                <form id="registerForm">
+
+                    <div class="row">
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="fullname"
+                                placeholder="Full Name"
+                                required>
+
+                        </div>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Email Address"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input
+                                type="tel"
+                                id="mobile"
+                                placeholder="Mobile Number"
+                                required>
+
+                        </div>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-calendar"></i>
+
+                            <input
+                                type="date"
+                                id="dob"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-user-graduate"></i>
+
+                            <select id="role">
+
+                                <option>Student</option>
+                                <option>Teacher</option>
+                                <option>Admin</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-venus-mars"></i>
+
+                            <select id="gender">
+
+                                <option>Male</option>
+                                <option>Female</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+                                        <!-- Password -->
+
+                    <div class="row">
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Password"
+                                required>
+
+                            <span class="toggle-password">
+                                <i class="fa-solid fa-eye"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm Password"
+                                required>
+
+                            <span class="toggle-password">
+                                <i class="fa-solid fa-eye"></i>
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Address -->
+
+                    <div class="input-box full">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <textarea
+                            id="address"
+                            rows="4"
+                            placeholder="Enter Your Address"></textarea>
+
+                    </div>
+
+                    <!-- Profile Upload -->
+
+                    <div class="upload-box">
+
+                        <label>
+
+                            <i class="fa-solid fa-image"></i>
+
+                            Upload Profile Photo
+
+                        </label>
+
+                        <input
+                            type="file"
+                            id="profile"
+                            accept="image/*">
+
+                    </div>
+
+                    <!-- Terms -->
+
+                    <div class="terms">
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                required>
+
+                            I agree to the
+                            <a href="#">Terms & Conditions</a>
+
+                        </label>
+
+                    </div>
+
+                    <!-- Register Button -->
+
+                    <button
+                        type="submit"
+                        class="register-btn">
+
+                        Create Account
+
+                    </button>
+
+                </form>
+
+                <!-- Login Link -->
+
+                <div class="login-link">
+
+                    Already have an account?
+
+                    <a href="login.html">
+
+                        Login Here
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,237 @@
+/* =========================
+   BODY
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:#f1f5f9;
+
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.quiz-header{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.quiz-header h1{
+
+    font-size:28px;
+
+}
+
+.timer{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+
+/* =========================
+   QUIZ CONTAINER
+========================= */
+
+.quiz-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:40px;
+
+}
+
+.quiz-card{
+
+    width:700px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:30px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.question-number{
+
+    color:#2563eb;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+#question{
+
+    margin-bottom:25px;
+
+}
+
+
+/* =========================
+   OPTIONS
+========================= */
+
+.options{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.option{
+
+    padding:15px;
+
+    border:2px solid #dbeafe;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.option:hover{
+
+    background:#eff6ff;
+
+}
+
+.option input{
+
+    margin-right:10px;
+
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.quiz-buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:30px;
+
+}
+
+button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+#submitBtn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    background:#16a34a;
+
+}
+
+#submitBtn:hover{
+
+    background:#15803d;
+
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+.result-box{
+
+    display:none;
+
+    width:600px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.result-box h2{
+
+    color:#16a34a;
+
+    margin-bottom:25px;
+
+}
+
+.result-box h3{
+
+    margin:15px 0;
+
+}
+
+.result-box button{
+
+    margin-top:25px;
+
+}

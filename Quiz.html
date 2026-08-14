@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz | EduLearn LMS</title>
+
+    <link rel="stylesheet"
+        href="Quiz.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="quiz-header">
+
+        <h1>
+            Web Development Quiz
+        </h1>
+
+        <div class="timer">
+
+            ⏰ Time Left :
+            <span id="timer">
+                10:00
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         QUIZ CONTAINER
+    ========================== -->
+
+    <main class="quiz-container">
+
+        <div class="quiz-card">
+
+            <div class="question-number">
+
+                Question
+
+                <span id="currentQuestion">
+                    1
+                </span>
+
+                of
+
+                <span id="totalQuestion">
+                    5
+                </span>
+
+            </div>
+
+
+            <h2 id="question">
+
+                Loading...
+
+            </h2>
+
+
+            <div id="options"
+                class="options">
+
+            </div>
+
+
+            <div class="quiz-buttons">
+
+                <button id="prevBtn">
+
+                    Previous
+
+                </button>
+
+                <button id="nextBtn">
+
+                    Next
+
+                </button>
+
+            </div>
+
+
+            <button id="submitBtn">
+
+                Submit Quiz
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================
+         RESULT
+    ========================== -->
+
+    <section id="result"
+        class="result-box">
+
+        <h2>
+
+            🎉 Quiz Completed
+
+        </h2>
+
+        <h3>
+
+            Score :
+            <span id="score">
+
+            </span>
+
+        </h3>
+
+        <h3>
+
+            Percentage :
+            <span id="percentage">
+
+            </span>
+
+        </h3>
+
+        <h3>
+
+            Status :
+            <span id="status">
+
+            </span>
+
+        </h3>
+
+        <button
+            onclick="goDashboard()">
+
+            Go To Dashboard
+
+        </button>
+
+    </section>
+
+    <script src="Quiz.js"></script>
+
+</body>
+
+</html>

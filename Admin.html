@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | EduLearn LMS</title>
+
+    <link rel="stylesheet"
+        href="Admin.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="admin-sidebar">
+
+        <div class="logo">
+
+            <span>Edu</span>Learn
+
+        </div>
+
+        <ul>
+
+            <li class="active">🏠 Dashboard</li>
+
+            <li>📚 Courses</li>
+
+            <li>📖 Lessons</li>
+
+            <li>📝 Assignments</li>
+
+            <li>❓ Quizzes</li>
+
+            <li>👨‍🎓 Students</li>
+
+            <li>🏆 Grades</li>
+
+            <li>⚙ Settings</li>
+
+        </ul>
+
+        <button id="logoutBtn">
+
+            Logout
+
+        </button>
+
+    </aside>
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="admin-main">
+
+        <header class="admin-header">
+
+            <h1>
+
+                Admin Dashboard
+
+            </h1>
+
+            <p>
+
+                Welcome Admin 👋
+
+            </p>
+
+        </header>
+
+        <!-- KPI CARDS -->
+
+        <section class="admin-cards">
+
+            <div class="card">
+
+                <h2 id="totalStudents">
+
+                    120
+
+                </h2>
+
+                <p>
+
+                    Students
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="totalCourses">
+
+                    6
+
+                </h2>
+
+                <p>
+
+                    Courses
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="totalAssignments">
+
+                    12
+
+                </h2>
+
+                <p>
+
+                    Assignments
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h2 id="totalQuizzes">
+
+                    8
+
+                </h2>
+
+                <p>
+
+                    Quizzes
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- QUICK ACTIONS -->
+
+        <section class="quick-actions">
+
+            <h2>
+
+                Quick Actions
+
+            </h2>
+
+            <div class="action-buttons">
+
+                <button id="addCourseBtn">
+
+                    ➕ Add Course
+
+                </button>
+
+                <button id="addLessonBtn">
+
+                    ➕ Add Lesson
+
+                </button>
+
+                <button id="addAssignmentBtn">
+
+                    ➕ Add Assignment
+
+                </button>
+
+                <button id="addQuizBtn">
+
+                    ➕ Add Quiz
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- STUDENT TABLE -->
+
+        <section class="student-list">
+
+            <h2>
+
+                Recent Students
+
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>Course</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="studentTable">
+
+                    <tr>
+
+                        <td>Rahul Kumar</td>
+
+                        <td>rahul@gmail.com</td>
+
+                        <td>Web Development</td>
+
+                        <td>Active</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Aman Singh</td>
+
+                        <td>aman@gmail.com</td>
+
+                        <td>Java Programming</td>
+
+                        <td>Active</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="Admin.js"></script>
+
+</body>
+
+</html>
